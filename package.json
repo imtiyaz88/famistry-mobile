@@ -1,0 +1,38 @@
+{
+  "name": "famistry-mobile",
+  "version": "1.0.0",
+  "description": "Production-grade React Native mobile app for family tree management",
+  "main": "index.tsx",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "eject": "expo eject",
+    "lint": "eslint . --ext .ts,.tsx",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-native": "^0.73.0",
+    "expo": "^50.0.0",
+    "expo-auth-session": "^5.4.0",
+    "expo-secure-store": "^12.3.1",
+    "expo-web-browser": "^12.3.2",
+    "@react-navigation/native": "^6.1.10",
+    "@react-navigation/native-stack": "^6.9.17",
+    "react-native-screens": "^3.27.0",
+    "react-native-safe-area-context": "^4.7.4",
+    "zustand": "^4.4.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.41",
+    "@types/react-native": "^0.73.0",
+    "typescript": "^5.3.3",
+    "@typescript-eslint/eslint-plugin": "^6.13.2",
+    "@typescript-eslint/parser": "^6.13.2",
+    "eslint": "^8.55.0"
+  },
+  "private": true
+}

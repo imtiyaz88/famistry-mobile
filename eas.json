@@ -1,0 +1,23 @@
+{
+  "build": {
+    "preview": {
+      "ios": {
+        "resourceClass": "large"
+      }
+    },
+    "preview2": {
+      "android": {
+        "gradleCommand": ":app:assembleRelease"
+      },
+      "preview": {
+        "ios": {
+          "resourceClass": "large"
+        }
+      }
+    },
+    "preview3": {
+      "developmentClient": {}
+    },
+    "production": {}
+  }
+}
